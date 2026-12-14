@@ -1,0 +1,75 @@
+ALMACÉN DE QUÍMICOS 1022 — VERSIÓN PARA TABLETA (v2.3)
+================================================================
+
+Esta carpeta es la app completa. Funciona sin internet una vez abierta
+la primera vez, y no necesita claude.ai.
+
+POR QUÉ HAY QUE SUBIRLA A UNA DIRECCIÓN https://
+El navegador solo deja usar la cámara y guardar la app para uso sin
+internet cuando se abre desde una dirección segura (https). Abrir el
+index.html directo desde la memoria del equipo NO sirve para escanear.
+
+La app no envía datos a ningún lado: el stock, las fechas, las fotos y
+las hojas de seguridad se guardan solo en el equipo que la usa. Lo que
+se sube es únicamente el programa (no trae datos de Rica).
+
+OPCIÓN A — GitHub Pages (gratis, recomendada)
+1. Crea una cuenta en github.com.
+2. Crea un repositorio nuevo, por ejemplo: quimicos-1022 (público).
+3. "Add file" > "Upload files": arrastra TODO el contenido de esta
+   carpeta (index.html, sw.js, manifest.webmanifest, iconos y la
+   carpeta vendor). Guarda con "Commit changes".
+4. Settings > Pages > Source: "Deploy from a branch", rama "main",
+   carpeta "/ (root)". Guarda.
+5. En un par de minutos queda en:
+   https://TU-USUARIO.github.io/quimicos-1022/
+
+OPCIÓN B — Netlify Drop (gratis)
+1. Entra a app.netlify.com/drop y crea una cuenta.
+2. Arrastra esta carpeta completa a la página.
+3. Te da una dirección https para abrir en la tableta.
+
+INSTALAR EN LA TABLETA
+1. Abre la dirección https en Chrome (Android) o Safari (iPhone/iPad).
+2. Menú > "Agregar a pantalla de inicio" (o "Instalar app").
+3. Ábrela una vez con internet. Desde ahí funciona sin internet.
+4. Datos > Modo almacén: actívalo.
+5. Permite la cámara la primera vez que toques Escanear.
+
+PASAR LOS DATOS DEL CELULAR A LA TABLETA
+1. En el celular: Datos > Respaldo > Descargar copia completa.
+2. Pasa ese archivo .json a la tableta (correo, carpeta compartida).
+3. En la tableta: Datos > Respaldo > Restaurar copia.
+   Incluye proveedores, fechas de caducidad, fotos y lo marcado como
+   "no vence".
+4. Las hojas de seguridad se suben aparte: Datos > Hojas de seguridad >
+   Subir (selecciona todos los PDF de la carpeta).
+
+CARPETA COMPARTIDA (MB51 Y MB52)
+La app no puede leer una carpeta de red sola: ningún navegador lo
+permite por seguridad. El flujo es:
+1. En la computadora, guarda el MB51 (y el MB52 al cierre de mes) en
+   la carpeta compartida.
+2. En la tableta: Datos > Importar desde la carpeta. Se abre el
+   selector de archivos: entra a la carpeta compartida y selecciona
+   TODOS los archivos.
+3. La app importa solo los nuevos, en orden de fecha, y omite los que
+   ya tenía.
+La carpeta tiene que verse desde el selector de archivos de la
+tableta. Si es Google Drive u OneDrive, basta con instalar su app y
+entrar con la cuenta. Si es una carpeta de red de Windows, se necesita
+un explorador de archivos con acceso a red.
+
+CONEXIÓN AUTOMÁTICA CON ONEDRIVE (correo del almacén)
+Ver CONECTAR-ONEDRIVE.txt. En la computadora solo se guarda el exporte de
+SAP en OneDrive > Quimicos-SAP > Exportes SAP; la tableta lo toma sola.
+
+ACTUALIZAR LA APP
+Sube los archivos nuevos encima de los anteriores. La tableta toma la
+versión nueva la próxima vez que se abra con internet. Los datos
+guardados no se pierden al actualizar.
+
+IMPORTANTE
+- No borres los datos del navegador en la tableta: ahí viven los datos.
+- La app avisa si pasan más de 10 días sin descargar la copia completa.
+- La copia no es opcional: es el único respaldo si el equipo se daña.

@@ -1,0 +1,44 @@
+CONECTAR LA APP AL ONEDRIVE DEL CORREO DEL ALMACÉN (una sola vez)
+=================================================================
+
+POR QUÉ HAY UN PASO EXTRA
+Microsoft no deja que una página web lea un OneDrive solo con el correo:
+la app tiene que estar "registrada" en la cuenta de Microsoft de Rica.
+Lo haces tú mismo con el correo del almacén; no se instala nada.
+
+A. PUBLICAR LA APP (si no lo hiciste)
+   Subir el contenido de esta carpeta a GitHub Pages (ver LEEME.txt).
+   Anota la dirección, ej: https://TU-USUARIO.github.io/quimicos-1022/
+
+B. REGISTRAR LA APP (5 minutos, desde la computadora)
+1. Entra a https://entra.microsoft.com con el correo del almacén.
+2. Menú: Aplicaciones (Applications) > Registros de aplicaciones
+   (App registrations) > Nuevo registro (New registration).
+3. Nombre: Almacen Quimicos 1022
+   Tipos de cuenta: Solo cuentas de este directorio organizativo.
+   URI de redirección: elige "Aplicación de página única (SPA)" y pega
+   la dirección de GitHub Pages (con la / al final).
+4. Toca Registrar. Copia el "Id. de aplicación (cliente)".
+   (No hace falta crear secretos ni certificados.)
+
+C. CARPETA EN ONEDRIVE (en la computadora corporativa)
+   En el OneDrive del correo del almacén crea:
+   Quimicos-SAP
+     ├─ Exportes SAP        <- aquí se guardan MB51 y MB52
+     ├─ Hojas de seguridad  <- los PDF
+     └─ Respaldos           <- la app lo llena sola
+
+D. EN LA TABLETA
+1. Abre la dirección de GitHub Pages en Chrome > Agregar a pantalla de inicio.
+2. Datos > Nube > Configuración: pega el Id. de aplicación. Guardar.
+   (Deja vacío el enlace: usa la carpeta Quimicos-SAP de ese OneDrive.)
+3. Iniciar sesión con Microsoft > correo del almacén > Aceptar permisos.
+Listo: al abrir la app y cada 15 minutos importa lo nuevo y sube el respaldo.
+
+SI ALGO SE TRANCA
+- En el paso B no aparece "Nuevo registro" o dice que no tienes permiso:
+  Rica bloqueó que los usuarios registren apps. TI tendría que hacer el
+  paso B (son los mismos datos).
+- Al iniciar sesión en la tableta dice "Se necesita aprobación del
+  administrador": TI solo tiene que entrar a ese registro > Permisos de API
+  > "Conceder consentimiento de administrador". Un clic.
